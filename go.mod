@@ -1,0 +1,3 @@
+module irobpi/ego
+
+go 1.25.1
